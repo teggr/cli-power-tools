@@ -9,6 +9,10 @@ Tools and utilities for Java CLI applications
 - Builder pattern for flexible configuration
 - Directory deletion utility
 
+## Requirements
+
+- Java 21 or later. **Java 17 is no longer supported**: this version is compiled for Java 21 (class file version 65) and will not run on Java 17 or earlier.
+
 ## Installation
 
 The library is built and available on jitpack: https://jitpack.io/#teggr/cli-power-tools
